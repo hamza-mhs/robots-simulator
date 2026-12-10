@@ -1,0 +1,36 @@
+import { HW } from '../../models/mount';
+import type { ProjectDef } from '../types';
+import { microSteps } from '../microsteps';
+import { arm } from './arm';
+import { car } from './car';
+import { gesture } from './gesture';
+import { hexapod } from './hexapod';
+import { lineFollower } from './linefollower';
+import { radar } from './radar';
+import { aiHexapod } from './aiHexapod';
+import { scoutHexapod } from './scoutHexapod';
+import { scoutWedge, scoutRhino } from './scoutArmor';
+import { dog } from './dog';
+import { tracker } from './tracker';
+import { balancer } from './balancer';
+import { quad } from './quad';
+import { rccar } from './rccar';
+import { talkingHead } from './talkingHead';
+import { mmRadar } from './mmradar';
+import { skywatch } from './skywatch';
+import { biped } from './biped';
+import { sumo } from './sumo';
+import { drummer } from './drummer';
+import { hand } from './hand';
+import { rover } from './rover';
+import { humanoid } from './humanoid';
+import { gr00tArm } from './gr00tArm';
+import { snake, mecanum, stewart, plotter, ttt } from './adv1';
+import { greenhouse, solar, lamp, tank, sorter } from './adv2';
+import { forceGripper, reactionWheel, servoJoint } from './phase6a';
+import { powerRover, weightSorter } from './phase6b';
+
+const RAW: ProjectDef[] = [hexapod, car, lineFollower, arm, gesture, radar, tracker, dog, balancer, aiHexapod, scoutHexapod, scoutWedge, scoutRhino, quad, rccar, talkingHead, mmRadar, skywatch, biped, sumo, drummer, hand, rover, humanoid, gr00tArm, snake, mecanum, stewart, plotter, ttt, greenhouse, solar, lamp, tank, sorter, servoJoint, forceGripper, weightSorter, powerRover, reactionWheel];
+/** authored steps, split into micro-steps (parts first, then each group of wires) */
+export const PROJECTS: ProjectDef[] = RAW.map(p => ({ ...p, parts: { ...HW, ...p.parts }, steps: microSteps(p) }));
+export const projectById = (id: string) => PROJECTS.find(p => p.id === id);

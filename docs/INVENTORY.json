@@ -1,0 +1,1235 @@
+{
+  "generatedAt": "2026-11-12T21:26:28.775Z",
+  "stages": [
+    {
+      "id": "s1",
+      "n": 1,
+      "title": "Electricity & the breadboard",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "s1-electricity",
+          "kind": "concept",
+          "title": "What electricity actually is",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "ohm",
+          "quiz": 3
+        },
+        {
+          "id": "s1-breadboard",
+          "kind": "build",
+          "title": "The breadboard: what's connected to what",
+          "tasks": 4,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-first-led",
+          "kind": "build",
+          "title": "Your first circuit: LED + resistor",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-meter",
+          "kind": "build",
+          "title": "The multimeter: measuring V, I and the loop law",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-series-parallel",
+          "kind": "build",
+          "title": "Series and parallel",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-divider",
+          "kind": "build",
+          "title": "Voltage dividers and potentiometers",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-switches",
+          "kind": "build",
+          "title": "Switches, buttons and control",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-power-heat",
+          "kind": "build",
+          "title": "Power, heat and resistor ratings",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-shorts-fuses",
+          "kind": "build",
+          "title": "Short circuits, fuses and batteries",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-ohms-continuity",
+          "kind": "build",
+          "title": "Measuring resistance, diodes and continuity",
+          "tasks": 4,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-fault-gap",
+          "kind": "fault",
+          "title": "Fault lab 1: the column trap",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-fault-reverse",
+          "kind": "fault",
+          "title": "Fault lab 2: dark and cold",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-fault-rails",
+          "kind": "fault",
+          "title": "Fault lab 3: the dead half",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-fault-burnt",
+          "kind": "fault",
+          "title": "Fault lab 4: it worked for a second",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s1-fault-gapcross",
+          "kind": "fault",
+          "title": "Fault lab 5: across the canyon",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "n": 2,
+      "title": "Components & semiconductors",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "s2-colorcode",
+          "kind": "concept",
+          "title": "Reading parts: colour codes and datasheets",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "colorcode",
+          "quiz": 3
+        },
+        {
+          "id": "s2-diodes",
+          "kind": "build",
+          "title": "Diodes: one-way valves",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s2-capacitors",
+          "kind": "build",
+          "title": "Capacitors and RC time",
+          "tasks": 2,
+          "steps": 0,
+          "widget": "rc",
+          "quiz": 0
+        },
+        {
+          "id": "s2-bjt",
+          "kind": "build",
+          "title": "Transistors (BJT): switch or amplifier",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s2-mosfet",
+          "kind": "build",
+          "title": "MOSFETs: switching real loads",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s2-zener",
+          "kind": "build",
+          "title": "Zener diodes and simple regulation",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s2-ldr",
+          "kind": "build",
+          "title": "Sensors: turning the world into a voltage",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s2-buzzer-driver",
+          "kind": "build",
+          "title": "Mini project: light-activated alarm",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        }
+      ]
+    },
+    {
+      "id": "sL",
+      "n": 3,
+      "title": "Digital logic",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "sL-binary",
+          "kind": "concept",
+          "title": "Binary: counting with switches",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "binary",
+          "quiz": 3
+        },
+        {
+          "id": "sL-gates",
+          "kind": "concept",
+          "title": "Logic gates and truth tables",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "gates",
+          "quiz": 3
+        },
+        {
+          "id": "sL-and-chip",
+          "kind": "build",
+          "title": "Your first logic chip: 74HC08",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "sL-nand",
+          "kind": "build",
+          "title": "NAND is universal: build AND from NANDs",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "sL-combinational",
+          "kind": "concept",
+          "title": "Combinational logic: adders and multiplexers",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "logic-circuits",
+          "quiz": 2
+        },
+        {
+          "id": "sL-half-adder",
+          "kind": "build",
+          "title": "Build a half adder with two chips",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "sL-sequential",
+          "kind": "concept",
+          "title": "Sequential logic: memory from feedback",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "logic-seq",
+          "quiz": 2
+        },
+        {
+          "id": "sL-latch-build",
+          "kind": "build",
+          "title": "Build a memory bit: NAND latch",
+          "tasks": 4,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "sL-to-mcu",
+          "kind": "concept",
+          "title": "From gates to microcontrollers",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 1
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "n": 4,
+      "title": "Microcontrollers & code",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "s3-what-mcu",
+          "kind": "concept",
+          "title": "What a microcontroller is",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "logic-levels",
+          "quiz": 2
+        },
+        {
+          "id": "s3-blink",
+          "kind": "concept",
+          "title": "Your first sketch: setup, loop, digitalWrite",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "arduino-blink",
+          "quiz": 1
+        },
+        {
+          "id": "s3-uno-first",
+          "kind": "build",
+          "title": "First upload: blink a real LED",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s3-pin-overload",
+          "kind": "fault",
+          "title": "Fault lab: killing a pin (on purpose)",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s3-inputs",
+          "kind": "concept",
+          "title": "Inputs: digitalRead, pull-ups, debouncing",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "arduino-button",
+          "quiz": 1
+        },
+        {
+          "id": "s3-button-build",
+          "kind": "build",
+          "title": "Buttons: pull-ups and floating inputs",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s3-analog",
+          "kind": "concept",
+          "title": "Analog input: the ADC and map()",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "arduino-analog",
+          "quiz": 1
+        },
+        {
+          "id": "s3-analog-build",
+          "kind": "build",
+          "title": "Analog in, PWM out: a dimmer",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s3-pwm",
+          "kind": "concept",
+          "title": "PWM: faking analog with fast switching",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "pwm",
+          "quiz": 1
+        },
+        {
+          "id": "s3-millis",
+          "kind": "concept",
+          "title": "Doing many things at once: millis() and state machines",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 1
+        },
+        {
+          "id": "s3-millis-build",
+          "kind": "build",
+          "title": "Multitasking with millis()",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s3-common-ground",
+          "kind": "fault",
+          "title": "Fault lab: two supplies, no common ground",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "n": 5,
+      "title": "Motors, drivers & power",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "s4-dc-motor",
+          "kind": "build",
+          "title": "DC motors: stall current and back-EMF",
+          "tasks": 1,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s4-hbridge",
+          "kind": "concept",
+          "title": "Direction: the H-bridge",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "hbridge",
+          "quiz": 1
+        },
+        {
+          "id": "s4-driver-build",
+          "kind": "build",
+          "title": "Driving a DC motor: direction and speed",
+          "tasks": 4,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s4-servos",
+          "kind": "concept",
+          "title": "Servos: position control in a box",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "servo",
+          "quiz": 1
+        },
+        {
+          "id": "s4-servo-first",
+          "kind": "build",
+          "title": "Your first servo",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s4-servo-power",
+          "kind": "fault",
+          "title": "Fault lab: three servos reset the Uno",
+          "tasks": 2,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s4-servo-stall",
+          "kind": "build",
+          "title": "Torque in practice: stalling a servo",
+          "tasks": 3,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s4-torque",
+          "kind": "concept",
+          "title": "Torque: will it lift?",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "torque",
+          "quiz": 1
+        },
+        {
+          "id": "s4-batteries",
+          "kind": "concept",
+          "title": "Batteries, regulators and power budgets",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "battery",
+          "quiz": 2
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "n": 6,
+      "title": "Mechanics, CAD & 3D",
+      "depth": "explainers",
+      "lessons": [
+        {
+          "id": "s5-frames",
+          "kind": "concept",
+          "title": "Coordinates, units and tolerances",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 1
+        },
+        {
+          "id": "s5-parametric",
+          "kind": "concept",
+          "title": "Parametric CAD: sketch → constrain → extrude",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "cad",
+          "quiz": 1
+        },
+        {
+          "id": "s5-printing",
+          "kind": "concept",
+          "title": "Designing for 3D printing",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 1
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "n": 7,
+      "title": "Kinematics, robots & physics",
+      "depth": "full",
+      "lessons": [
+        {
+          "id": "s6-fk-ik",
+          "kind": "concept",
+          "title": "Forward & inverse kinematics (2 joints)",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "ik2",
+          "quiz": 1
+        },
+        {
+          "id": "s6-hexapod",
+          "kind": "concept",
+          "title": "The hexapod: 3-DOF legs and gaits",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "robot-hexapod",
+          "quiz": 1
+        },
+        {
+          "id": "s6-rover",
+          "kind": "concept",
+          "title": "Wheeled robots: differential drive",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "robot-rover",
+          "quiz": 1
+        },
+        {
+          "id": "s6-arm",
+          "kind": "concept",
+          "title": "Robot arms and the workspace",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "robot-arm",
+          "quiz": 0
+        },
+        {
+          "id": "s6-physics",
+          "kind": "concept",
+          "title": "Physics simulation: gravity, friction, torque limits",
+          "tasks": 3,
+          "steps": 0,
+          "widget": "physics-hexapod",
+          "quiz": 0
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "n": 8,
+      "title": "From breadboard to PCB",
+      "depth": "intro",
+      "lessons": [
+        {
+          "id": "s7-workflow",
+          "kind": "concept",
+          "title": "The PCB workflow",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 1
+        },
+        {
+          "id": "s7-traces",
+          "kind": "concept",
+          "title": "Trace width and current",
+          "tasks": 0,
+          "steps": 0,
+          "widget": "tracewidth",
+          "quiz": 0
+        },
+        {
+          "id": "s7-atmega",
+          "kind": "concept",
+          "title": "Your own Arduino: the minimal ATmega328P circuit",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "n": 9,
+      "title": "Simulation & AI integration",
+      "depth": "intro",
+      "lessons": [
+        {
+          "id": "s8-sim",
+          "kind": "concept",
+          "title": "The simulation ladder",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        },
+        {
+          "id": "s8-llm",
+          "kind": "concept",
+          "title": "Connecting a robot to an LLM API",
+          "tasks": 0,
+          "steps": 0,
+          "widget": null,
+          "quiz": 0
+        }
+      ]
+    }
+  ],
+  "projectLessons": [
+    {
+      "id": "p-traffic",
+      "level": 1,
+      "title": "Traffic light",
+      "steps": 6
+    },
+    {
+      "id": "p-morse",
+      "level": 1,
+      "title": "Morse code SOS beacon",
+      "steps": 4
+    },
+    {
+      "id": "p-nightlight",
+      "level": 1,
+      "title": "Automatic night light",
+      "steps": 5
+    },
+    {
+      "id": "p-reaction",
+      "level": 1,
+      "title": "Reaction-timer game",
+      "steps": 3
+    },
+    {
+      "id": "p-binary",
+      "level": 1,
+      "title": "Binary counter",
+      "steps": 4
+    },
+    {
+      "id": "p-battery",
+      "level": 1,
+      "title": "Battery voltage monitor",
+      "steps": 4
+    },
+    {
+      "id": "p-staircase",
+      "level": 1,
+      "title": "Two-way staircase light (no code)",
+      "steps": 4
+    },
+    {
+      "id": "p-knob-servo",
+      "level": 1,
+      "title": "Knob-controlled servo",
+      "steps": 3
+    },
+    {
+      "id": "p-dice",
+      "level": 1,
+      "title": "Electronic dice",
+      "steps": 3
+    },
+    {
+      "id": "p-servo-gauge",
+      "level": 1,
+      "title": "Servo-dial thermometer",
+      "steps": 3
+    },
+    {
+      "id": "p-crossing",
+      "level": 2,
+      "title": "Pedestrian crossing (state machine)",
+      "steps": 5
+    },
+    {
+      "id": "p-parking",
+      "level": 2,
+      "title": "Parking sensor",
+      "steps": 5
+    },
+    {
+      "id": "p-thermostat",
+      "level": 2,
+      "title": "Thermostat fan with hysteresis",
+      "steps": 5
+    },
+    {
+      "id": "p-tracker",
+      "level": 2,
+      "title": "Light-seeking servo (solar tracker)",
+      "steps": 4
+    },
+    {
+      "id": "p-motor-ctrl",
+      "level": 2,
+      "title": "Motor speed & direction controller",
+      "steps": 4
+    },
+    {
+      "id": "p-full-adder",
+      "level": 2,
+      "title": "Full adder from three logic chips (no code)",
+      "steps": 4
+    },
+    {
+      "id": "p-tripwire",
+      "level": 2,
+      "title": "Laser tripwire alarm with memory",
+      "steps": 4
+    },
+    {
+      "id": "p-combo-lock",
+      "level": 2,
+      "title": "Combination lock with servo latch",
+      "steps": 4
+    },
+    {
+      "id": "p-rover",
+      "level": 3,
+      "title": "Obstacle-avoiding rover (bench build)",
+      "steps": 5
+    },
+    {
+      "id": "p-ik-arm",
+      "level": 3,
+      "title": "2-joint robot arm with inverse kinematics",
+      "steps": 4
+    },
+    {
+      "id": "p-teach-arm",
+      "level": 3,
+      "title": "Teach-and-replay arm",
+      "steps": 3
+    },
+    {
+      "id": "p-hex-leg",
+      "level": 3,
+      "title": "Hexapod leg on the bench",
+      "steps": 4
+    },
+    {
+      "id": "p-hex-physics",
+      "level": 3,
+      "title": "Hexapod in physics: will it stand, will it walk?",
+      "steps": 5
+    }
+  ],
+  "logicLessons": [
+    {
+      "id": "switches",
+      "sec": "Basics",
+      "title": "Switches and lights",
+      "graded": true
+    },
+    {
+      "id": "meet",
+      "sec": "Basics",
+      "title": "Meet the seven gates",
+      "graded": false
+    },
+    {
+      "id": "not",
+      "sec": "Basics",
+      "title": "NOT: the opposite",
+      "graded": true
+    },
+    {
+      "id": "and",
+      "sec": "Basics",
+      "title": "AND: both",
+      "graded": true
+    },
+    {
+      "id": "or",
+      "sec": "Basics",
+      "title": "OR: either",
+      "graded": true
+    },
+    {
+      "id": "stairs",
+      "sec": "Basics",
+      "title": "Stair light (XOR by hand)",
+      "graded": true
+    },
+    {
+      "id": "bumpers",
+      "sec": "Basics",
+      "title": "Your first robot brain",
+      "graded": true
+    },
+    {
+      "id": "nand-not",
+      "sec": "Gates from gates",
+      "title": "NOT from NAND",
+      "graded": true
+    },
+    {
+      "id": "nand-and",
+      "sec": "Gates from gates",
+      "title": "AND from NAND",
+      "graded": true
+    },
+    {
+      "id": "nand-or",
+      "sec": "Gates from gates",
+      "title": "OR from NAND",
+      "graded": true
+    },
+    {
+      "id": "nand-xor",
+      "sec": "Gates from gates",
+      "title": "XOR from four NANDs",
+      "graded": true
+    },
+    {
+      "id": "demorgan",
+      "sec": "Gates from gates",
+      "title": "De Morgan's law",
+      "graded": true
+    },
+    {
+      "id": "mystery1",
+      "sec": "Gates from gates",
+      "title": "Mystery gate",
+      "graded": true
+    },
+    {
+      "id": "majority",
+      "sec": "Gates from gates",
+      "title": "Majority vote",
+      "graded": true
+    },
+    {
+      "id": "half-adder",
+      "sec": "Adding numbers",
+      "title": "Half adder",
+      "graded": true
+    },
+    {
+      "id": "full-adder",
+      "sec": "Adding numbers",
+      "title": "Full adder",
+      "graded": true
+    },
+    {
+      "id": "adder2",
+      "sec": "Adding numbers",
+      "title": "Two-bit adder",
+      "graded": true
+    },
+    {
+      "id": "equal",
+      "sec": "Adding numbers",
+      "title": "Are they equal?",
+      "graded": true
+    },
+    {
+      "id": "mux",
+      "sec": "Choosing",
+      "title": "Multiplexer",
+      "graded": true
+    },
+    {
+      "id": "decoder",
+      "sec": "Choosing",
+      "title": "Decoder",
+      "graded": true
+    },
+    {
+      "id": "loop",
+      "sec": "Memory",
+      "title": "A loop that never settles",
+      "graded": false
+    },
+    {
+      "id": "sr",
+      "sec": "Memory",
+      "title": "SR latch: one bit of memory",
+      "graded": true
+    },
+    {
+      "id": "dlatch",
+      "sec": "Memory",
+      "title": "D latch",
+      "graded": true
+    },
+    {
+      "id": "dff",
+      "sec": "Memory",
+      "title": "D flip-flop",
+      "graded": true
+    },
+    {
+      "id": "div2",
+      "sec": "Memory",
+      "title": "Divide by two",
+      "graded": true
+    },
+    {
+      "id": "counter",
+      "sec": "Memory",
+      "title": "Two-bit counter",
+      "graded": true
+    },
+    {
+      "id": "alu",
+      "sec": "Put it together",
+      "title": "A one-bit ALU",
+      "graded": true
+    },
+    {
+      "id": "mystery2",
+      "sec": "Put it together",
+      "title": "Mystery box",
+      "graded": true
+    },
+    {
+      "id": "x-sub",
+      "sec": "Test yourself",
+      "title": "Half subtractor",
+      "graded": true
+    },
+    {
+      "id": "x-parity",
+      "sec": "Test yourself",
+      "title": "Parity checker",
+      "graded": true
+    },
+    {
+      "id": "x-greater",
+      "sec": "Test yourself",
+      "title": "Bigger than",
+      "graded": true
+    },
+    {
+      "id": "x-mux4",
+      "sec": "Test yourself",
+      "title": "Four-way selector",
+      "graded": true
+    },
+    {
+      "id": "x-alarm",
+      "sec": "Test yourself",
+      "title": "Car alarm",
+      "graded": true
+    },
+    {
+      "id": "x-nor-only",
+      "sec": "Test yourself",
+      "title": "XNOR from NOR only",
+      "graded": true
+    },
+    {
+      "id": "x-seg",
+      "sec": "Test yourself",
+      "title": "Seven-segment: segment \"a\"",
+      "graded": true
+    }
+  ],
+  "studioProjects": [
+    {
+      "id": "hexapod",
+      "name": "18-servo hexapod",
+      "steps": 53,
+      "wires": 45
+    },
+    {
+      "id": "car",
+      "name": "Obstacle-avoiding car",
+      "steps": 23,
+      "wires": 24
+    },
+    {
+      "id": "line-follower",
+      "name": "Line-following racer",
+      "steps": 19,
+      "wires": 24
+    },
+    {
+      "id": "arm",
+      "name": "Joystick robot arm",
+      "steps": 16,
+      "wires": 18
+    },
+    {
+      "id": "gesture-arm",
+      "name": "Gesture-controlled arm",
+      "steps": 17,
+      "wires": 20
+    },
+    {
+      "id": "radar",
+      "name": "Ultrasonic \"radar\" scanner",
+      "steps": 14,
+      "wires": 13
+    },
+    {
+      "id": "drone-tracker",
+      "name": "Drone-tracking camera",
+      "steps": 16,
+      "wires": 11
+    },
+    {
+      "id": "robot-dog",
+      "name": "8-servo robot dog",
+      "steps": 21,
+      "wires": 29
+    },
+    {
+      "id": "balancer",
+      "name": "Self-balancing robot",
+      "steps": 23,
+      "wires": 26
+    },
+    {
+      "id": "ai-hexapod",
+      "name": "Talking hexapod with a face",
+      "steps": 35,
+      "wires": 61
+    },
+    {
+      "id": "scout-hexapod",
+      "name": "Scout hexapod (camera, laser, Claude)",
+      "steps": 50,
+      "wires": 69
+    },
+    {
+      "id": "scout-wedge",
+      "name": "Scout hexapod · Wedge armour",
+      "steps": 51,
+      "wires": 69
+    },
+    {
+      "id": "scout-rhino",
+      "name": "Scout hexapod · Rhino armour",
+      "steps": 51,
+      "wires": 69
+    },
+    {
+      "id": "quadcopter",
+      "name": "5-inch quadcopter",
+      "steps": 21,
+      "wires": 19
+    },
+    {
+      "id": "rc-car",
+      "name": "Radio-controlled car + your own transmitter",
+      "steps": 44,
+      "wires": 53
+    },
+    {
+      "id": "talking-head",
+      "name": "Talking robot head (powered by Claude)",
+      "steps": 41,
+      "wires": 28
+    },
+    {
+      "id": "mmwave-radar",
+      "name": "Real radar station with a sweep display",
+      "steps": 21,
+      "wires": 21
+    },
+    {
+      "id": "sky-watch",
+      "name": "Sky-watch: drone sound detector",
+      "steps": 25,
+      "wires": 32
+    },
+    {
+      "id": "biped",
+      "name": "Two-legged walking robot",
+      "steps": 12,
+      "wires": 12
+    },
+    {
+      "id": "mini-sumo",
+      "name": "Mini-sumo fighting robot",
+      "steps": 20,
+      "wires": 28
+    },
+    {
+      "id": "robot-drummer",
+      "name": "Robot drummer",
+      "steps": 37,
+      "wires": 34
+    },
+    {
+      "id": "robot-hand",
+      "name": "Robot hand + flex-sensor glove",
+      "steps": 36,
+      "wires": 38
+    },
+    {
+      "id": "mars-rover",
+      "name": "Rocker-bogie rover with a Claude mission planner",
+      "steps": 37,
+      "wires": 49
+    },
+    {
+      "id": "humanoid",
+      "name": "Mini humanoid (17 servos)",
+      "steps": 40,
+      "wires": 46
+    },
+    {
+      "id": "gr00t-arm",
+      "name": "Robot arm with a robot brain model (NVIDIA GR00T)",
+      "steps": 33,
+      "wires": 20
+    },
+    {
+      "id": "snake",
+      "name": "Robot snake (10 joints)",
+      "steps": 26,
+      "wires": 31
+    },
+    {
+      "id": "mecanum",
+      "name": "Mecanum robot that maps the room",
+      "steps": 37,
+      "wires": 61
+    },
+    {
+      "id": "stewart",
+      "name": "Self-levelling Stewart platform",
+      "steps": 19,
+      "wires": 25
+    },
+    {
+      "id": "plotter",
+      "name": "Drawing robot (pen plotter)",
+      "steps": 15,
+      "wires": 10
+    },
+    {
+      "id": "tictactoe",
+      "name": "Tic-tac-toe robot (Claude plays you)",
+      "steps": 17,
+      "wires": 18
+    },
+    {
+      "id": "greenhouse",
+      "name": "Smart greenhouse",
+      "steps": 26,
+      "wires": 32
+    },
+    {
+      "id": "solar-tracker",
+      "name": "Dual-axis solar tracker",
+      "steps": 18,
+      "wires": 22
+    },
+    {
+      "id": "desk-lamp",
+      "name": "Robot desk lamp",
+      "steps": 16,
+      "wires": 22
+    },
+    {
+      "id": "tank-arm",
+      "name": "Tracked rover with arm and FPV camera",
+      "steps": 39,
+      "wires": 63
+    },
+    {
+      "id": "color-sorter",
+      "name": "Colour-sorting conveyor",
+      "steps": 28,
+      "wires": 24
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Copied unmodified from https://github.com/KiCad/kicad-footprints (read-only mirror of the KiCad 5 footprint library), commit:
+7ebfa6b23cc292a56f751b7b5f4a0e12eeef69dd Fri Oct 2 05:39:30 2020 +0200

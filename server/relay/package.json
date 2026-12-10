@@ -1,0 +1,9 @@
+{
+  "name": "circuitlab-relay",
+  "private": true,
+  "type": "module",
+  "description": "Pairing relay for CircuitLab hardware sharing. See docs/PHASE4.md.",
+  "scripts": { "start": "node relay.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.23.0" }
+}
